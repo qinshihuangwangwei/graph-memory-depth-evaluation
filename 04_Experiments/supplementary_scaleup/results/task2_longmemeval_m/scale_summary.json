@@ -1,0 +1,48 @@
+{
+  "prepare_meta": {
+    "n_raw": 500,
+    "n_abs_excluded": 30,
+    "n_raw_items_with_dup_distractors": 425,
+    "n_dup_distractor_slots_dropped": 1115,
+    "n_lmm": 470,
+    "n_lmm_matched_458": 458,
+    "n_lmm_raw_unique_45": 45,
+    "n_lmt": 433,
+    "total_session_slots_lmm": 222249,
+    "unique_session_passages": 48793,
+    "unique_texts_total": 49263,
+    "multi_answer_lmm": 300,
+    "total_session_slots_lmt": 201245
+  },
+  "discordant_summary": {
+    "LMM": {
+      "n_queries": 469,
+      "n_edges": 30290,
+      "n_states": 5449,
+      "discordant_rows_any_edge": 58,
+      "varying_rows": 58
+    },
+    "LMM_458": {
+      "n_queries": 457,
+      "n_edges": 29514,
+      "n_states": 5301,
+      "discordant_rows_any_edge": 56,
+      "varying_rows": 56
+    },
+    "LMT": {
+      "n_queries": 432,
+      "n_edges": 27222,
+      "n_states": 5023,
+      "discordant_rows_any_edge": 49,
+      "varying_rows": 49
+    },
+    "LMM_uniq45": {
+      "n_queries": 45,
+      "n_edges": 2949,
+      "n_states": 531,
+      "discordant_rows_any_edge": 4,
+      "varying_rows": 4
+    }
+  },
+  "elapsed_seconds": 37.34
+}

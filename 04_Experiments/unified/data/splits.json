@@ -1,0 +1,147 @@
+[
+  {
+    "fold": 0,
+    "train": [
+      "conv-43",
+      "conv-44",
+      "conv-47",
+      "conv-48",
+      "conv-49",
+      "conv-50"
+    ],
+    "validation": [
+      "conv-41",
+      "conv-42"
+    ],
+    "test": [
+      "conv-26",
+      "conv-30"
+    ],
+    "sizes": [
+      954,
+      351,
+      231
+    ],
+    "best": [
+      3,
+      4,
+      3
+    ]
+  },
+  {
+    "fold": 1,
+    "train": [
+      "conv-26",
+      "conv-30",
+      "conv-47",
+      "conv-48",
+      "conv-49",
+      "conv-50"
+    ],
+    "validation": [
+      "conv-43",
+      "conv-44"
+    ],
+    "test": [
+      "conv-41",
+      "conv-42"
+    ],
+    "sizes": [
+      884,
+      301,
+      351
+    ],
+    "best": [
+      5,
+      3,
+      6
+    ]
+  },
+  {
+    "fold": 2,
+    "train": [
+      "conv-26",
+      "conv-30",
+      "conv-41",
+      "conv-42",
+      "conv-49",
+      "conv-50"
+    ],
+    "validation": [
+      "conv-47",
+      "conv-48"
+    ],
+    "test": [
+      "conv-43",
+      "conv-44"
+    ],
+    "sizes": [
+      894,
+      341,
+      301
+    ],
+    "best": [
+      5,
+      4,
+      4
+    ]
+  },
+  {
+    "fold": 3,
+    "train": [
+      "conv-26",
+      "conv-30",
+      "conv-41",
+      "conv-42",
+      "conv-43",
+      "conv-44"
+    ],
+    "validation": [
+      "conv-49",
+      "conv-50"
+    ],
+    "test": [
+      "conv-47",
+      "conv-48"
+    ],
+    "sizes": [
+      883,
+      312,
+      341
+    ],
+    "best": [
+      9,
+      4,
+      5
+    ]
+  },
+  {
+    "fold": 4,
+    "train": [
+      "conv-41",
+      "conv-42",
+      "conv-43",
+      "conv-44",
+      "conv-47",
+      "conv-48"
+    ],
+    "validation": [
+      "conv-26",
+      "conv-30"
+    ],
+    "test": [
+      "conv-49",
+      "conv-50"
+    ],
+    "sizes": [
+      993,
+      231,
+      312
+    ],
+    "best": [
+      3,
+      11,
+      6
+    ]
+  }
+]

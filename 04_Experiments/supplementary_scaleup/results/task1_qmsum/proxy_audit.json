@@ -1,0 +1,12 @@
+{
+  "n_fixed_queries": 728,
+  "n_fixed_edges": 3038,
+  "opposing_hop_edges_fixed": 39,
+  "ref_graph_p_rate": 0.5666208791208791,
+  "ref_proxy_j_rate": 0.5638736263736264,
+  "ref_exact_agreement_rate": 0.9862637362637363,
+  "all_edges_exact_agreement_rate": 0.9960500329163924,
+  "all_edges_credit_corr": 0.9828953359809527,
+  "ref_signed_err": 0.0027472527472527475,
+  "ref_abs_err": 0.013736263736263736
+}

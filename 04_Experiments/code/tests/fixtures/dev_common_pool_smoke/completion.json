@@ -1,0 +1,100 @@
+{
+  "status": "dev_computation_complete",
+  "scientific_status": "not_confirmatory; no H1/H2 acceptance",
+  "finished_utc": "2026-11-27T14:47:21.139447+00:00",
+  "entries": [
+    {
+      "condition": "NULL",
+      "seed": 7,
+      "raw_stream": "NULL_7_stream.json",
+      "evaluation": "NULL_7_evaluation.json",
+      "status": "dev_only",
+      "failure_counts": {
+        "mechanism_p": 0,
+        "one_step_p": 0,
+        "ppr": 0,
+        "ppmi_svd": 0,
+        "recency": 0,
+        "frequency": 0,
+        "bm25": 0,
+        "random": 0,
+        "relevance_oracle": 0,
+        "decoy_hit_ceiling": 0
+      },
+      "empty_counts": {
+        "mechanism_p": 2,
+        "one_step_p": 2,
+        "ppr": 2,
+        "ppmi_svd": 2,
+        "recency": 2,
+        "frequency": 2,
+        "bm25": 8,
+        "random": 2,
+        "relevance_oracle": 3,
+        "decoy_hit_ceiling": 8
+      }
+    },
+    {
+      "condition": "SIGNAL+",
+      "seed": 7,
+      "raw_stream": "SIGNALplus_7_stream.json",
+      "evaluation": "SIGNALplus_7_evaluation.json",
+      "status": "dev_only",
+      "failure_counts": {
+        "mechanism_p": 0,
+        "one_step_p": 0,
+        "ppr": 0,
+        "ppmi_svd": 0,
+        "recency": 0,
+        "frequency": 0,
+        "bm25": 0,
+        "random": 0,
+        "relevance_oracle": 0,
+        "decoy_hit_ceiling": 0
+      },
+      "empty_counts": {
+        "mechanism_p": 0,
+        "one_step_p": 0,
+        "ppr": 0,
+        "ppmi_svd": 0,
+        "recency": 0,
+        "frequency": 0,
+        "bm25": 8,
+        "random": 0,
+        "relevance_oracle": 2,
+        "decoy_hit_ceiling": 8
+      }
+    },
+    {
+      "condition": "DECOY",
+      "seed": 7,
+      "raw_stream": "DECOY_7_stream.json",
+      "evaluation": "DECOY_7_evaluation.json",
+      "status": "dev_only",
+      "failure_counts": {
+        "mechanism_p": 0,
+        "one_step_p": 0,
+        "ppr": 0,
+        "ppmi_svd": 0,
+        "recency": 0,
+        "frequency": 0,
+        "bm25": 0,
+        "random": 0,
+        "relevance_oracle": 0,
+        "decoy_hit_ceiling": 0
+      },
+      "empty_counts": {
+        "mechanism_p": 0,
+        "one_step_p": 0,
+        "ppr": 0,
+        "ppmi_svd": 0,
+        "recency": 0,
+        "frequency": 0,
+        "bm25": 8,
+        "random": 0,
+        "relevance_oracle": 2,
+        "decoy_hit_ceiling": 4
+      }
+    }
+  ]
+}

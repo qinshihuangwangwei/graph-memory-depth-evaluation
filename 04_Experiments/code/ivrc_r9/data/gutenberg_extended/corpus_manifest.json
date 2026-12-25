@@ -1,0 +1,477 @@
+{
+  "n_nltk_total": 18,
+  "n_nltk_evaluated": 12,
+  "n_pg_extended": 26,
+  "n_total_evaluated": 38,
+  "n_total_tfidf_pool": 44,
+  "deduplication": {
+    "unique_sha256_count": 44,
+    "max_5gram_jaccard_new_vs_nltk18": 0.0,
+    "max_5gram_pair_new_vs_nltk18": null,
+    "max_5gram_jaccard_within_new26": 0.0011020939785592627,
+    "max_5gram_pair_within_new26": [
+      "dickens-great_expectations.txt",
+      "eliot-middlemarch.txt"
+    ]
+  },
+  "books": [
+    {
+      "book_id": "austen-emma.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 887071,
+      "n_content_tokens": 53996,
+      "sha256": "71b0923d75fcf2f1faa897b22da8de8e2476d7478a2b22388eb58a3420e00215"
+    },
+    {
+      "book_id": "austen-persuasion.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 466292,
+      "n_content_tokens": 29257,
+      "sha256": "cec097657cbfeb62aafe178973f514fa07ab66a5e28ea025ebd5d51ca870e40f"
+    },
+    {
+      "book_id": "austen-sense.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 673022,
+      "n_content_tokens": 41371,
+      "sha256": "57b169c7cfa502896dee25bd66616f61cc1d21084caf31f015176ee46fda9718"
+    },
+    {
+      "book_id": "bible-kjv.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 4332554,
+      "n_content_tokens": 281729,
+      "sha256": "3f56c9f0bbc796312aacc5fcb49a799f5c5f729f00db3f86bff26319a93bfede"
+    },
+    {
+      "book_id": "blake-poems.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 38153,
+      "n_content_tokens": 3032,
+      "sha256": "840897a66e23a47dd1fd56b864f421b2be0af074dc081244f7995bf26939eee9"
+    },
+    {
+      "book_id": "bryant-stories.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 249439,
+      "n_content_tokens": 14964,
+      "sha256": "c87f2c50a00055010f02edb6bb643aabe2473465da7f62db43cb4cda1a1c768d"
+    },
+    {
+      "book_id": "burgess-busterbrown.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 84663,
+      "n_content_tokens": 5243,
+      "sha256": "7d8b1648ffeaa7268819c62852e5653f2f295528411c8c895ce3941581146331"
+    },
+    {
+      "book_id": "carroll-alice.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 144395,
+      "n_content_tokens": 8496,
+      "sha256": "5ce9042c0d8536b072b61d4c7c4e6d70c72d9dbb5f3d816261326d9280749266"
+    },
+    {
+      "book_id": "chesterton-ball.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 457450,
+      "n_content_tokens": 30847,
+      "sha256": "99c228c288d0fec4023cf60043cb99d9f8991e4114d4a0b8400c3b5b137ca559"
+    },
+    {
+      "book_id": "chesterton-brown.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 406629,
+      "n_content_tokens": 27698,
+      "sha256": "67027976205b4b30e367c704807f56c8ffac3e8ea6037d993e57ab1fe28447ec"
+    },
+    {
+      "book_id": "chesterton-thursday.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 320525,
+      "n_content_tokens": 21762,
+      "sha256": "8b431a2a8db84089cd6f83fa66610c3b12c04114609df6e90137c0c58f2c5493"
+    },
+    {
+      "book_id": "edgeworth-parents.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 935158,
+      "n_content_tokens": 56162,
+      "sha256": "543b2162782f839b9917b88956acbd7507df37c543286c16c228b36dda0cf950"
+    },
+    {
+      "book_id": "melville-moby_dick.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 1242990,
+      "n_content_tokens": 88714,
+      "sha256": "dc2466ee3c2e6e2ea1f86233d142e4b5578fdc1d6f0ca657bee7572202a980c7"
+    },
+    {
+      "book_id": "milton-paradise.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 468220,
+      "n_content_tokens": 37659,
+      "sha256": "49028a77c557de1459e96c026edbe72997be2d9015925f7baefb793cd6fe706f"
+    },
+    {
+      "book_id": "shakespeare-caesar.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 112310,
+      "n_content_tokens": 8483,
+      "sha256": "a62d5a50106f348e9de81ac1a5d2fd8840d34d012a2924fab172ef607dcf45b0"
+    },
+    {
+      "book_id": "shakespeare-hamlet.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": true,
+      "n_chars": 162881,
+      "n_content_tokens": 11960,
+      "sha256": "1eceab7027ad7e0cc25c6b6aadcb2e6bb070395cb2085f775ac732d63d5db240"
+    },
+    {
+      "book_id": "shakespeare-macbeth.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 100351,
+      "n_content_tokens": 7913,
+      "sha256": "d4a204352cfe5924cbae76f764225d120e9f7617d39cb8c949dedd3f306353ac"
+    },
+    {
+      "book_id": "whitman-leaves.txt",
+      "source": "nltk_gutenberg",
+      "pg_id": null,
+      "evaluated": false,
+      "n_chars": 711215,
+      "n_content_tokens": 54893,
+      "sha256": "93ebaf1dccc8f1514b4b1c2f52e64e81829113fc58cff63fb51ada0c72f99c3e"
+    },
+    {
+      "book_id": "dickens-great_expectations.txt",
+      "source": "project_gutenberg",
+      "pg_id": 1400,
+      "author": "Charles Dickens",
+      "title": "Great Expectations",
+      "evaluated": true,
+      "n_chars": 994617,
+      "n_content_tokens": 59613,
+      "sha256": "b8ed36381a778163bb64691e827e629dbccead1f978f66a2d033e1a018a5a3cf"
+    },
+    {
+      "book_id": "bronte_c-jane_eyre.txt",
+      "source": "project_gutenberg",
+      "pg_id": 1260,
+      "author": "Charlotte Brontë",
+      "title": "Jane Eyre",
+      "evaluated": true,
+      "n_chars": 1022380,
+      "n_content_tokens": 68774,
+      "sha256": "a535895cbb7c9bd50f8ae3f30e001ac5c0f25ce5925d61e6277e2a597102d6ca"
+    },
+    {
+      "book_id": "bronte_e-wuthering_heights.txt",
+      "source": "project_gutenberg",
+      "pg_id": 768,
+      "author": "Emily Brontë",
+      "title": "Wuthering Heights",
+      "evaluated": true,
+      "n_chars": 645606,
+      "n_content_tokens": 43095,
+      "sha256": "6ed5d10a515e2e025b0941dbccf22f291b2212a22226b3c2e442ce27ba93d71a"
+    },
+    {
+      "book_id": "shelley-frankenstein.txt",
+      "source": "project_gutenberg",
+      "pg_id": 84,
+      "author": "Mary Shelley",
+      "title": "Frankenstein",
+      "evaluated": true,
+      "n_chars": 419337,
+      "n_content_tokens": 29138,
+      "sha256": "bde72e6909fb0caebf375b81f7a63140d2b6ffab49a473c670a498dee96934a8"
+    },
+    {
+      "book_id": "stoker-dracula.txt",
+      "source": "project_gutenberg",
+      "pg_id": 345,
+      "author": "Bram Stoker",
+      "title": "Dracula",
+      "evaluated": true,
+      "n_chars": 845890,
+      "n_content_tokens": 52081,
+      "sha256": "27ff3ad852dccfe9edc06a56b7f5936520148f66bf358ab2e229a576cd076c1b"
+    },
+    {
+      "book_id": "stevenson-treasure_island.txt",
+      "source": "project_gutenberg",
+      "pg_id": 120,
+      "author": "Robert Louis Stevenson",
+      "title": "Treasure Island",
+      "evaluated": true,
+      "n_chars": 364520,
+      "n_content_tokens": 23394,
+      "sha256": "ef67b01f998cbd2c75650bd8aad781ddedb50dccc9d4725eefb93efa68a72f71"
+    },
+    {
+      "book_id": "doyle-hound_baskervilles.txt",
+      "source": "project_gutenberg",
+      "pg_id": 2852,
+      "author": "Arthur Conan Doyle",
+      "title": "The Hound of the Baskervilles",
+      "evaluated": true,
+      "n_chars": 354132,
+      "n_content_tokens": 20145,
+      "sha256": "3c3e43511782f4be9a74587b2ffdc4d69fd6b982b572659375b6d41a4acb7f2b"
+    },
+    {
+      "book_id": "wilde-dorian_gray.txt",
+      "source": "project_gutenberg",
+      "pg_id": 174,
+      "author": "Oscar Wilde",
+      "title": "The Picture of Dorian Gray",
+      "evaluated": true,
+      "n_chars": 429313,
+      "n_content_tokens": 28251,
+      "sha256": "aa8346331b9532dab86d8ab25a4a4ad598dc1c79e7ec2ed66157db9881861236"
+    },
+    {
+      "book_id": "wells-war_of_the_worlds.txt",
+      "source": "project_gutenberg",
+      "pg_id": 36,
+      "author": "H. G. Wells",
+      "title": "The War of the Worlds",
+      "evaluated": true,
+      "n_chars": 337424,
+      "n_content_tokens": 24297,
+      "sha256": "029c1790450e9437aacdde1d70cc51a884cbfcc0b57e266f378070e88e4b3dee"
+    },
+    {
+      "book_id": "hawthorne-scarlet_letter.txt",
+      "source": "project_gutenberg",
+      "pg_id": 25344,
+      "author": "Nathaniel Hawthorne",
+      "title": "The Scarlet Letter",
+      "evaluated": true,
+      "n_chars": 492030,
+      "n_content_tokens": 34558,
+      "sha256": "8b8c1d2c41cc5d4153dd5d8d375efd038e6cc7cbce0ec446eaacd27b8b9bfe6c"
+    },
+    {
+      "book_id": "twain-huckleberry_finn.txt",
+      "source": "project_gutenberg",
+      "pg_id": 76,
+      "author": "Mark Twain",
+      "title": "Adventures of Huckleberry Finn",
+      "evaluated": true,
+      "n_chars": 571053,
+      "n_content_tokens": 34375,
+      "sha256": "8c3f8b1b64e9d4390411b5df69b26246560a3c42a7d264deb8f1f91929b7fd4c"
+    },
+    {
+      "book_id": "conrad-heart_of_darkness.txt",
+      "source": "project_gutenberg",
+      "pg_id": 219,
+      "author": "Joseph Conrad",
+      "title": "Heart of Darkness",
+      "evaluated": true,
+      "n_chars": 209895,
+      "n_content_tokens": 14149,
+      "sha256": "56e2c3f429ebc19aa5bfb837a4e0bbe73263f5b742e7d14ec445540baf88a729"
+    },
+    {
+      "book_id": "london-white_fang.txt",
+      "source": "project_gutenberg",
+      "pg_id": 910,
+      "author": "Jack London",
+      "title": "White Fang",
+      "evaluated": true,
+      "n_chars": 397559,
+      "n_content_tokens": 28100,
+      "sha256": "7032490bac7a835ab53704a05124992b3e7d888da441e97e9ea12a5fd2b513fb"
+    },
+    {
+      "book_id": "verne-twenty_thousand_leagues.txt",
+      "source": "project_gutenberg",
+      "pg_id": 164,
+      "author": "Jules Verne",
+      "title": "Twenty Thousand Leagues under the Sea",
+      "evaluated": true,
+      "n_chars": 597841,
+      "n_content_tokens": 42578,
+      "sha256": "0c0e40524077497b77161d996dedc416348b9af80c3e138daf975f75926eeae2"
+    },
+    {
+      "book_id": "hardy-tess.txt",
+      "source": "project_gutenberg",
+      "pg_id": 110,
+      "author": "Thomas Hardy",
+      "title": "Tess of the d'Urbervilles",
+      "evaluated": true,
+      "n_chars": 841182,
+      "n_content_tokens": 55749,
+      "sha256": "14da30484f26d4c97e794019907c885f10af586065f0f470c6b2986448bc5b0b"
+    },
+    {
+      "book_id": "eliot-middlemarch.txt",
+      "source": "project_gutenberg",
+      "pg_id": 145,
+      "author": "George Eliot",
+      "title": "Middlemarch",
+      "evaluated": true,
+      "n_chars": 1780178,
+      "n_content_tokens": 114316,
+      "sha256": "db33091e5dfb388041d13c5037409b0b08833628d3b06c24ab7fd9f522249923"
+    },
+    {
+      "book_id": "collins-moonstone.txt",
+      "source": "project_gutenberg",
+      "pg_id": 155,
+      "author": "Wilkie Collins",
+      "title": "The Moonstone",
+      "evaluated": true,
+      "n_chars": 1073378,
+      "n_content_tokens": 68600,
+      "sha256": "3b01fb5c9101d304fa7d4662f36257245a7dce56bd80e297d9450a33f04c985e"
+    },
+    {
+      "book_id": "kipling-jungle_book.txt",
+      "source": "project_gutenberg",
+      "pg_id": 236,
+      "author": "Rudyard Kipling",
+      "title": "The Jungle Book",
+      "evaluated": true,
+      "n_chars": 273030,
+      "n_content_tokens": 18781,
+      "sha256": "716d1b35047dd9bbbc0b22cb0f8371f3abecda01af748e70b5c7d4c658170ab7"
+    },
+    {
+      "book_id": "alcott-little_women.txt",
+      "source": "project_gutenberg",
+      "pg_id": 514,
+      "author": "Louisa May Alcott",
+      "title": "Little Women",
+      "evaluated": true,
+      "n_chars": 1007152,
+      "n_content_tokens": 66182,
+      "sha256": "c6308b76332136d22a5dfc45e7e4eb8aaa5a8d416ad032fd5544f96af46a0231"
+    },
+    {
+      "book_id": "montgomery-anne_green_gables.txt",
+      "source": "project_gutenberg",
+      "pg_id": 45,
+      "author": "L. M. Montgomery",
+      "title": "Anne of Green Gables",
+      "evaluated": true,
+      "n_chars": 561144,
+      "n_content_tokens": 38078,
+      "sha256": "bd14660006ea9d0394bb29548740dac66f9987d68876163f509deacfb5d1e9b0"
+    },
+    {
+      "book_id": "defoe-robinson_crusoe.txt",
+      "source": "project_gutenberg",
+      "pg_id": 521,
+      "author": "Daniel Defoe",
+      "title": "Robinson Crusoe",
+      "evaluated": true,
+      "n_chars": 621521,
+      "n_content_tokens": 35836,
+      "sha256": "c9d8973a9a18d094e77fd4ae518a78714a87c699246534a588f6d7517a932978"
+    },
+    {
+      "book_id": "swift-gullivers_travels.txt",
+      "source": "project_gutenberg",
+      "pg_id": 829,
+      "author": "Jonathan Swift",
+      "title": "Gulliver's Travels",
+      "evaluated": true,
+      "n_chars": 582411,
+      "n_content_tokens": 39549,
+      "sha256": "0c3e288408fd2c8940f5169518dda829d101cc58b9f709337bfe3055400235cc"
+    },
+    {
+      "book_id": "dumas-monte_cristo.txt",
+      "source": "project_gutenberg",
+      "pg_id": 1184,
+      "author": "Alexandre Dumas",
+      "title": "The Count of Monte Cristo",
+      "evaluated": true,
+      "n_chars": 2625622,
+      "n_content_tokens": 174254,
+      "sha256": "b719c17174271b75d42c59393cfe9361489c283689f89c7c5e0f52e05ff8444f"
+    },
+    {
+      "book_id": "tolstoy-anna_karenina.txt",
+      "source": "project_gutenberg",
+      "pg_id": 1399,
+      "author": "Leo Tolstoy",
+      "title": "Anna Karenina",
+      "evaluated": true,
+      "n_chars": 1964766,
+      "n_content_tokens": 122639,
+      "sha256": "8c17942439a37d85838cea7f079a8eaec081e43e91b60334d18ec3cc70cccef9"
+    },
+    {
+      "book_id": "dostoevsky-crime_punishment.txt",
+      "source": "project_gutenberg",
+      "pg_id": 2554,
+      "author": "Fyodor Dostoevsky",
+      "title": "Crime and Punishment",
+      "evaluated": true,
+      "n_chars": 1135849,
+      "n_content_tokens": 69668,
+      "sha256": "ca13494d1b2b07cb5fe47146a1e5cccffd9667e4fd29c8aaecd4fd0ed981e7ff"
+    },
+    {
+      "book_id": "james-turn_of_the_screw.txt",
+      "source": "project_gutenberg",
+      "pg_id": 209,
+      "author": "Henry James",
+      "title": "The Turn of the Screw",
+      "evaluated": true,
+      "n_chars": 228467,
+      "n_content_tokens": 13340,
+      "sha256": "e74de22bfcb3a3013b538614217d5bd4081ac03860ba348c1512774960378cfb"
+    }
+  ],
+  "minilm_cache_g38": {
+    "path": "code/ivrc_r9/data/minilm_vocab_cache_g38.npz",
+    "n_words": 5020,
+    "sha256": "ee06b668ff173285382bf4e2f546d843dfee74ca04ec60f172e9b93bcfc0d355",
+    "raw_weight_sha256": {
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    }
+  }
+}

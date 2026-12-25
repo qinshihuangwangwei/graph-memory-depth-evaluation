@@ -1,0 +1,136 @@
+{
+  "N": 728,
+  "T0_double": 16,
+  "T0_net": 8.0,
+  "greedy_eq17_strict_reversal_min_k_if_positive": 7,
+  "threshold_tie_le_0": {
+    "feasible": true,
+    "changes": 8,
+    "doubleCredit": 0,
+    "netCredit": 0.0,
+    "objective": 8.0,
+    "dual": 8.0
+  },
+  "threshold_strict_rev_le_m1": {
+    "feasible": true,
+    "changes": 9,
+    "doubleCredit": -2,
+    "netCredit": -1.0,
+    "objective": 9.0,
+    "dual": 9.0
+  },
+  "budgets": {
+    "0": {
+      "feasible": true,
+      "changes": 0,
+      "doubleCredit": 16,
+      "netCredit": 8.0,
+      "objective": 16.0,
+      "dual": 16.0
+    },
+    "7": {
+      "feasible": true,
+      "changes": 7,
+      "doubleCredit": 2,
+      "netCredit": 1.0,
+      "objective": 2.0,
+      "dual": 2.0
+    },
+    "8": {
+      "feasible": true,
+      "changes": 8,
+      "doubleCredit": 0,
+      "netCredit": 0.0,
+      "objective": 0.0,
+      "dual": 0.0
+    },
+    "9": {
+      "feasible": true,
+      "changes": 9,
+      "doubleCredit": -2,
+      "netCredit": -1.0,
+      "objective": -2.0,
+      "dual": -2.0
+    },
+    "10": {
+      "feasible": true,
+      "changes": 10,
+      "doubleCredit": -4,
+      "netCredit": -2.0,
+      "objective": -4.0,
+      "dual": -4.0
+    },
+    "20": {
+      "feasible": true,
+      "changes": 20,
+      "doubleCredit": -24,
+      "netCredit": -12.0,
+      "objective": -24.0,
+      "dual": -24.0
+    },
+    "30": {
+      "feasible": true,
+      "changes": 30,
+      "doubleCredit": -44,
+      "netCredit": -22.0,
+      "objective": -44.0,
+      "dual": -44.0
+    },
+    "40": {
+      "feasible": true,
+      "changes": 40,
+      "doubleCredit": -64,
+      "netCredit": -32.0,
+      "objective": -64.0,
+      "dual": -64.0
+    },
+    "50": {
+      "feasible": true,
+      "changes": 50,
+      "doubleCredit": -84,
+      "netCredit": -42.0,
+      "objective": -84.0,
+      "dual": -84.0
+    },
+    "75": {
+      "feasible": true,
+      "changes": 75,
+      "doubleCredit": -109,
+      "netCredit": -54.5,
+      "objective": -109.0,
+      "dual": -109.0
+    },
+    "100": {
+      "feasible": true,
+      "changes": 100,
+      "doubleCredit": -129,
+      "netCredit": -64.5,
+      "objective": -129.0,
+      "dual": -129.0
+    },
+    "150": {
+      "feasible": true,
+      "changes": 115,
+      "doubleCredit": -129,
+      "netCredit": -64.5,
+      "objective": -129.0,
+      "dual": -129.0
+    },
+    "250": {
+      "feasible": true,
+      "changes": 119,
+      "doubleCredit": -129,
+      "netCredit": -64.5,
+      "objective": -129.0,
+      "dual": -129.0
+    },
+    "728": {
+      "feasible": true,
+      "changes": 137,
+      "doubleCredit": -129,
+      "netCredit": -64.5,
+      "objective": -129.0,
+      "dual": -129.0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "QMSum (Specific queries with turn spans)",
+  "G_total": 232,
+  "G_eff_retained": 220,
+  "total_turns": 129177,
+  "total_entities": 142008,
+  "mean_turns_per_meeting": 556.7974137931035,
+  "total_queries": 1576,
+  "n_feasible_wp_queries": 740,
+  "n_kept_reference": 728,
+  "retention_rate": 0.4619289340101523,
+  "total_5obs_edges_all_q": 9217,
+  "total_wp_edges_all_q": 3050,
+  "total_wp_edges_kept": 3038,
+  "hops_active_counts": {
+    "both_1_3": 1576,
+    "only_1": 0,
+    "only_3": 0,
+    "neither": 0
+  },
+  "shift_H_minus_D": {
+    "mean": 0.008928571428571428,
+    "se_cr1": 0.007654284204388978,
+    "ci95": [
+      -0.0061569156774125555,
+      0.02401405853455541
+    ],
+    "p_cr1_t": 0.24468899874183325,
+    "p_flip": 0.28587141285871415
+  },
+  "milp_max_timeouts": 0,
+  "elapsed_seconds": 396.99
+}

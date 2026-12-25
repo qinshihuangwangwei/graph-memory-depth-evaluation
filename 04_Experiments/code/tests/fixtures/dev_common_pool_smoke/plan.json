@@ -1,0 +1,54 @@
+{
+  "protocol": "common-pool-dev-v1",
+  "status": "DEV_ONLY_NOT_PREREGISTERED",
+  "started_utc": "2026-11-27T14:47:20.783495+00:00",
+  "arguments": {
+    "seed0": 7,
+    "streams": 1,
+    "conditions": [
+      "NULL",
+      "SIGNAL+",
+      "DECOY"
+    ],
+    "name": "dev_common_pool_smoke"
+  },
+  "scope": "legacy smoke generator; common-pool evaluation plumbing only",
+  "new_controlled_generator": false,
+  "H1_verdict": null,
+  "H2_verdict": null,
+  "environment": {
+    "python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "D:\\python\\python.exe",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu_count": 24,
+    "packages": {
+      "numpy": "2.5.3",
+      "scipy": null,
+      "networkx": "3.7",
+      "pytest": "9.1.1",
+      "pandas": null,
+      "statsmodels": null
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    },
+    "source_sha256": {
+      "code/ivrc/__init__.py": "f5b5e75caeeb6d28b519ed4d778df6f8363fc92b9bd92e1b56de65ac7586fc7b",
+      "code/ivrc/baselines.py": "2c847ff97ab7ce3de5b9fb8880fe19622fae21493e2c294ff165a486432695c9",
+      "code/ivrc/config.py": "d1a37e75c505c9b45084d05b14c61f4d398dbd398aa0cf489ade13d1d8c352cd",
+      "code/ivrc/evaluation.py": "b458e61d4eefed1db4376dd79c89a9660f6db1ce3ffa928e2539debf3a07662c",
+      "code/ivrc/generator.py": "136398d97502533eea4f92d7e69d7d7e4581c71c85e579b409dc3ad7227e4ad4",
+      "code/ivrc/mechanism.py": "17cb1665fdf73fdca56df5a93227cd941b094fb12e90afd41424c0dc379a9e4d",
+      "code/ivrc/metrics.py": "5e8d013ee90aadfc8547b83b37ab74a199434cbfc9db2c328ce776d8b6a6ebc1",
+      "code/ivrc/nulls.py": "8ced1e2f47b03098211cda1bcb19f220ac027345687f2b00572c751fa24b1c19",
+      "code/ivrc/stats.py": "39015ade0cc78f80a91ec8a6c699ff72baad2d1c45050c42af1c15f763246419",
+      "code/ivrc_next/__init__.py": "b4252d2721308fd55e8c9719ec4f9837eb32e920bdcf751d650812436199b145",
+      "code/ivrc_next/evaluation.py": "2a304c9e0ed41af219c9af2c2d362da0ea6a476326321ce5f8ae50262fd47e2f",
+      "code/scripts/run_development_protocol.py": "1e84a9385111729344726ab7c20dcafba3464e92e2b76b7b0a2cdf55d8771ba2"
+    },
+    "ppr_backend": "numpy.linalg.solve, weighted P, dangling rows use personalization",
+    "svd_backend": "numpy.linalg.svd, full deterministic decomposition, no random fallback"
+  }
+}

@@ -1,0 +1,7 @@
+# Secondary checks after seeing the primary session results
+
+The primary W contrasts were small. This motivates a sensitivity check with a different neural architecture and stronger lexical inputs. Retain all original results. No threshold, primary model or endpoint is replaced.
+
+1. Apply the held-out session NBF weights without fitting to LoCoMo turns using the archived E5 passage vectors and the identical primary rule for building semantic and temporal edges. Reuse the original 757 query IDs, evidence and exact distance and mean-targeted negative indices. This holds the original evaluations fixed but transfers across memory granularity.
+2. Fit shared GATv2 attention with and without BM25 input, 16 channels, one head and self-loops on the same directed neighbor union. Same LoCoMo splits, seeds, epoch budget, losses, batch size, criterion and optimizer. Compare W using the existing D and H indices, the full tilt path and full-list MRR. The lexical variant adds standardized BM25 as a feature and averages it with standardized E5 for the skip connection. Use the fixed average also as a graph-free comparator. Run deletion of non-self edges after training. This is a stress test, not an architecture ranking exercise.
+3. Retain all saved neural outputs for labels-free inference replay. Report single-seed sensitivity and effects on depth discordance independently of the signed contrast.

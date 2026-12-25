@@ -1,0 +1,1 @@
+Post-hoc extension after observing the direction change. Minimize Hamming distance from H under caliper-only no-reuse assignments achieving One minus Graph-P <=0 and <0. Recompute a small descriptive budget grid (0, 10, 20, 30, 40, 50, 75, 100, 150, 250, 757). No hypothesis test.
