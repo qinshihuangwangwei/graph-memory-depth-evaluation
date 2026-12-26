@@ -2,7 +2,7 @@
   "N": 728,
   "T0_double": 16,
   "T0_net": 8.0,
-  "greedy_eq17_strict_reversal_min_k_if_positive": 7,
+  "greedy_eq17_strict_reversal_min_k_if_positive": 9,
   "threshold_tie_le_0": {
     "feasible": true,
     "changes": 8,

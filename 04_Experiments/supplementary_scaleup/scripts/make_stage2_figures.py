@@ -18,7 +18,7 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 SUP_ROOT = HERE.parent
-R2 = HERE.parents[3]
+R2 = HERE.parents[2]
 SUP = SUP_ROOT / 'results'
 
 SUP_FIG = SUP / 'figures'

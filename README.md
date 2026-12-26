@@ -9,29 +9,39 @@ Reproducible code, derived numeric records, optimization witnesses, and figure-g
 ## Repository Layout
 
 - `03_Figures/` — Vector figure generation scripts (`plot.py`, `neural_plot.py`, `build_diagrams.py`), editable `.drawio` source diagrams, and rendered PDF/SVG/PNG figures. See `03_Figures/README.md`.
-- `04_Experiments/unified/` — Trained session retriever pipeline (NBFNet, GATv2, GATv2+BM25), 45 task-specific `.safetensors` checkpoints, numeric `.npz` feature archives, exact common-tilt envelope sweep, and output-perturbation bounds. See `04_Experiments/unified/README.md`.
+- `04_Experiments/unified/` — Trained session retriever pipeline (NBFNet, GATv2, GATv2+BM25), 45 task-specific `.safetensors` checkpoints, numeric `.npz` feature archives (`LC`, `LM`, `LT`), exact common-tilt envelope sweep, and output-perturbation bounds. See `04_Experiments/unified/README.md`.
 - `04_Experiments/r2/` — Fixed-walk turn-level matching-bound MILP replay, one-hop tie stratification, minimum-edit reversal radius, timestamp/encoder ablations, and bipartite null diagnostics. See `04_Experiments/r2/README.md`.
-- `04_Experiments/supplementary_scaleup/` — Large-scale external validation scripts and CSV/JSON outputs for QMSum (232 meetings, 1,576 queries) and zero-shot LongMemEval-M (470 queries).
+- `04_Experiments/supplementary_scaleup/` — Large-scale external validation scripts (`task1_qmsum_eval.py`, `task2_lmm_features_infer_eval.py`, `make_stage2_figures.py`) and CSV/JSON outputs for QMSum (232 meetings, 1,576 queries) and zero-shot LongMemEval-M (470 queries).
 - `SHA256_RELEASE.txt` — SHA-256 checksums covering the packaged computational supplement files.
 
-## Quick Offline Replay
+## Tiered Offline Replay & Verification
 
-All numeric tables, MILP matching bounds, common-tilt sweeps, and figures can be verified offline from the derived numerical records without raw dialogue texts, book corpora, or pretrained encoder weights. Run from `04_Experiments/` (with `PYTHONUTF8=1`, `PYTHONDONTWRITEBYTECODE=1`, and single-threaded BLAS `OPENBLAS_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `OMP_NUM_THREADS=1`):
+Because upstream redistribution terms and derived feature sizes differ across benchmarks, verification operates at three levels (run from `04_Experiments/` with `PYTHONUTF8=1`, `PYTHONDONTWRITEBYTECODE=1`, and single-threaded BLAS `OPENBLAS_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `OMP_NUM_THREADS=1`):
+
+1. **Primary benchmarks — full offline solver, sweep, and figure replay** (no raw texts, book corpora, or pretrained encoder weights required):
 
 ```bash
-# 1. Trained session protocol, common-tilt sweep, and Figure 3 / S2
+# Trained session protocol (LC/LM/LT), common-tilt sweep, and Figure S2 / 2-panel Fig. 3 baseline
 python -B unified/envelope.py
 python -B unified/evaluate.py
 python -B unified/robust.py
 python -B unified/secondary.py
 python -B ../03_Figures/neural_plot.py
 
-# 2. Fixed-walk turn-level MILP bounds, tie diagnostics, and Figures 1, 4--6, 8--9, S4
+# Fixed-walk turn-level MILP bounds, tie diagnostics, and Figures 1, 4--6, 8--9, S4
 python -B r2/replay.py
 python -B ../03_Figures/plot.py
 ```
 
-Detailed environment specifications and optional source-text reconstruction steps are documented in `04_Experiments/unified/README.md`, `04_Experiments/r2/README.md`, and `04_Experiments/README.md`.
+2. **Large-scale external validations (QMSum and LongMemEval-M) — archived summary, edge/path, and publication figure replay**:
+
+`04_Experiments/supplementary_scaleup/results/` archives the aggregate CSV/JSON summaries, QMSum MILP bound/edit-radius outputs, and LongMemEval-M edge/path tables (`edges_LMM*.csv`, `path_LMM*.csv`). Run `make_stage2_figures.py` **after** `neural_plot.py` to render the final 3-panel Figure 3 (`07_neural`) and Figure 7 (`09_qmsum_scale`):
+
+```bash
+python -B supplementary_scaleup/scripts/make_stage2_figures.py
+```
+
+3. **Source-level reconstruction** (re-solving QMSum MILPs from raw turns, encoding LongMemEval-M `.npz` features, or replaying individual checkpoints on `LMM`): requires downloading the upstream datasets and third-party pretrained encoder weights listed below under their respective licenses; see `04_Experiments/unified/README.md`, `04_Experiments/r2/README.md`, and `04_Experiments/README.md`.
 
 ## Upstream Datasets and Pretrained Models
 

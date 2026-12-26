@@ -1,6 +1,12 @@
 # Computational supplement for fixed and trained retrieval
 
-Start with [the R2 instructions](r2/README.md) for the revised analyses and clean numerical replay. See [the session study](unified/README.md) for the neural experiments, Table and Figure reproduction and data dictionary. The complete paper has seven figures. For Figures 1 and 3–7 and earlier analyses see [the preceding experiments](EXTENSIONS.md). The original README follows. Its figure numbers, checksums and evaluation instructions apply to the original baseline only. Use SHA256_RELEASE.txt at the archive root to check this edition.
+Start with [the R2 instructions](r2/README.md) for the revised analyses and clean numerical replay. See [the session study](unified/README.md) for the neural experiments, Table and Figure reproduction and data dictionary. The complete paper has nine figures. For Figures 1 and 4--6, 8--9 and earlier analyses see [the preceding experiments](EXTENSIONS.md). The original README follows. Its figure numbers, checksums and evaluation instructions apply to the original baseline only. Use SHA256_RELEASE.txt at the archive root to check this edition.
+
+## Tiered replay scope (primary vs. large-scale external validations)
+
+1. **Full offline solver, sweep, and figure replay (primary benchmarks):** All LoCoMo turn/session, LongMemEval-S (`LC`/`LM`/`LT`), synthetic, and Gutenberg tables, MILP matching bounds, common-tilt sweeps, and figures can be fully recomputed offline from the packaged derived records without raw texts or pretrained weights.
+2. **Archived summary, edge, and figure replay (QMSum and LongMemEval-M):** `supplementary_scaleup/results/` provides the archived aggregate tables, QMSum MILP summaries, and `LMM` edge/path records needed to verify reported summaries and regenerate the final 3-panel Figure 3 (`07_neural`) and Figure 7 (`09_qmsum_scale`) via `python -B supplementary_scaleup/scripts/make_stage2_figures.py` (run after `../03_Figures/neural_plot.py`).
+3. **Source-level reconstruction:** Re-solving QMSum MILPs from raw turns or encoding LongMemEval-M `.npz` features and replaying individual GATv2/NBFNet checkpoints on `LMM` requires obtaining the upstream datasets and pretrained encoder weights under their original licenses.
 
 # Computational supplement
 

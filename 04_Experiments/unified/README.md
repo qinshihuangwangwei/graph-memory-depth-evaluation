@@ -12,9 +12,10 @@ python unified/evaluate.py
 python unified/robust.py
 python unified/secondary.py
 python ../03_Figures/neural_plot.py
+python supplementary_scaleup/scripts/make_stage2_figures.py
 ```
 
-The first command uses 160 exhaustive small-instance checks. The next computes eligibility, assignments, the rational sweep, uniform comparisons, and complete-list statistics. The third independently intersects half-lines to verify the sweep and calculates perturbation bounds. The fourth recomputes architectural controls and reads the separate turn transfer. Use check_release.py and ../03_Figures/plot.py for the preceding turn, external and mechanism analyses. See EXTENSIONS.md for those experiments.
+The first command uses 160 exhaustive small-instance checks. The next computes eligibility, assignments, the rational sweep, uniform comparisons, and complete-list statistics. The third independently intersects half-lines to verify the sweep and calculates perturbation bounds. The fourth recomputes architectural controls and reads the separate turn transfer. `neural_plot.py` renders Supplementary Figure S2 and the two-panel Figure 3 baseline, and `supplementary_scaleup/scripts/make_stage2_figures.py` renders the final three-panel Figure 3 (`07_neural`) and Figure 7 (`09_qmsum_scale`) from archived `task1_qmsum` and `task2_longmemeval_m` outputs (`LMM.npz` is omitted from the supplement due to upstream-derived feature size and can be rebuilt with the Stage 2 preparation scripts). Use check_release.py and ../03_Figures/plot.py for the preceding turn, external and mechanism analyses. See EXTENSIONS.md for those experiments.
 
 ## 2. Inference replay or refitting
 

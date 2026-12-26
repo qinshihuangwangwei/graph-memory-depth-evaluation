@@ -8,7 +8,10 @@ Use the root manifest before writing any result. Work in a fresh extraction from
 python r2/replay.py
 python ../03_Figures/plot.py
 python ../03_Figures/neural_plot.py
+python supplementary_scaleup/scripts/make_stage2_figures.py
 ```
+
+Note that `neural_plot.py` renders Supplementary Figure S2 and the two-panel baseline of Figure 3; run `supplementary_scaleup/scripts/make_stage2_figures.py` afterward to render the final three-panel Figure 3 (`07_neural`) and Figure 7 (`09_qmsum_scale`).
 
 Replay recalculates the new summaries, class extrema and 4,400 solver endpoints. It compares the objective values to the archive, checks primal witnesses independently and runs 64 toy extrema. Worker memory and solver times will change. Different optimal witnesses can have different class counts. In that case keep the records produced together. For a quick audit without reoptimizing use python r2/replay.py --stored. A solver time limit yields a status, feasible solution (the reference if needed) and certificate bound in witness.csv. The strict verification step then stops, so a partial solution cannot pass as an optimum. Use the supplied SciPy version for the bundled HiGHS interface.
 

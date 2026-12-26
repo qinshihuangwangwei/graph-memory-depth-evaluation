@@ -6,9 +6,11 @@ joint MILP bounds across 1%-5% slack (r2/bounds.py).
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import itertools
 import json
+import os
 import sys
 import time
 import warnings
@@ -27,7 +29,7 @@ sys.dont_write_bytecode = True
 
 SUP_ROOT = Path(__file__).resolve().parents[1]
 EXP_DIR = Path(__file__).resolve().parents[2]
-CACHE_DIR = SUP_ROOT / "_raw_cache"
+CACHE_DIR = Path(os.environ["QMSUM_RAW_CACHE"]) if os.environ.get("QMSUM_RAW_CACHE") else (SUP_ROOT / "_raw_cache")
 OUT_DIR = SUP_ROOT / "results" / "task1_qmsum"
 
 sys.path.insert(0, str(EXP_DIR))
@@ -196,6 +198,9 @@ def milp_cluster_solver(
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--only-edit-radius", action="store_true", help="Compute edit_radius.json and exit.")
+    args = parser.parse_args()
     t0 = time.time()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -472,7 +477,8 @@ def main() -> None:
             "win_earliest_uniform_kept": float(df_kept[f"unif_{k}"].mean()),
             "win_earliest_matched_kept": float(np.mean(matched_ref_wins[k])),
         })
-    write_csv(OUT_DIR / "table5_full_list.csv", table5_rows)
+    if not args.only_edit_radius:
+        write_csv(OUT_DIR / "table5_full_list.csv", table5_rows)
 
     # =========================================================================
     # 2. Table 6: Reoptimized Fixed-Row Designs + CR1-t CIs
@@ -607,7 +613,8 @@ def main() -> None:
             d_og.append(vD)
             h_og.append(vH)
     shift_inf = summarize_cluster_inference(h_minus_d_clusters, h_minus_d_diffs, null_value=0.0, estimand_name="Shift_H_minus_D")
-    write_csv(OUT_DIR / "table6_fixed_designs.csv", table6_rows)
+    if not args.only_edit_radius:
+        write_csv(OUT_DIR / "table6_fixed_designs.csv", table6_rows)
 
     # =========================================================================
     # 3. 1-Hop Tie-Stratified Shift Decomposition (Fig. 1B / r2/audit.py)
@@ -682,7 +689,8 @@ def main() -> None:
                 row[f"{key}{c1}{c2}"] = int(cnt)
             row[f"{key}_disagree"] = int(np.sum(arr[m, 0] != arr[m, 1]))
         tie_rows.append(row)
-    write_csv(OUT_DIR / "tie_decomposition.csv", tie_rows)
+    if not args.only_edit_radius:
+        write_csv(OUT_DIR / "tie_decomposition.csv", tie_rows)
 
     # =========================================================================
     # 4. Build Complete Edge Frame (`edges`) + Proxy Audit + Eq. 17 Edit Radius
@@ -778,7 +786,8 @@ def main() -> None:
         "ref_signed_err": float((g_cr[ref_mask] - j_cr[ref_mask]).mean()),
         "ref_abs_err": float(np.abs(g_cr[ref_mask] - j_cr[ref_mask]).mean()),
     }
-    (OUT_DIR / "proxy_audit.json").write_text(json.dumps(proxy_audit, indent=2), encoding="utf-8")
+    if not args.only_edit_radius:
+        (OUT_DIR / "proxy_audit.json").write_text(json.dumps(proxy_audit, indent=2), encoding="utf-8")
 
     # Eq. 17 Global Exact Minimum Reversal Edit Radius (on df_fixed_edges, matching radius.py)
     _, i_rad = np.unique((df_fixed_edges["sid"] + "_" + df_fixed_edges["i"].astype(str)).to_numpy(), return_inverse=True)
@@ -812,12 +821,19 @@ def main() -> None:
             "dual": float(res.mip_dual_bound),
         }
 
-    # Greedy Eq. (17) per-row max loss bound
-    row_ref_v = v_rad[edit_vec == 0]
+    # Greedy Eq. (16) per-row max loss bound (aligned by row index i_rad)
+    ref_mask_rad = edit_vec == 0
+    order_ref = np.argsort(i_rad[ref_mask_rad])
+    assert np.array_equal(i_rad[ref_mask_rad][order_ref], np.arange(N_kept))
+    row_ref_v = v_rad[ref_mask_rad][order_ref]
     row_min_v = np.array([v_rad[i_rad == r].min() for r in range(N_kept)])
-    row_max_v = np.array([v_rad[i_rad == r].max() for r in range(N_kept)])
+    assert np.all(row_ref_v >= row_min_v)
     d_losses = np.sort((row_ref_v - row_min_v) / 2.0)[::-1]
-    greedy_k_rev = int(np.searchsorted(np.cumsum(d_losses), T0_double / 2.0 + 1e-9)) if T0_double > 0 else 0
+    if T0_double > 0:
+        strict_hits = np.flatnonzero(np.cumsum(d_losses) > T0_double / 2.0 + 1e-12)
+        greedy_k_rev = int(strict_hits[0] + 1) if strict_hits.size else N_kept + 1
+    else:
+        greedy_k_rev = 0
 
     radius_out: dict[str, Any] = {
         "N": N_kept,
@@ -842,6 +858,9 @@ def main() -> None:
         radius_out["threshold_tie_ge_0"] = r0
         radius_out["threshold_strict_rev_ge_1"] = rp1
     (OUT_DIR / "edit_radius.json").write_text(json.dumps(radius_out, indent=2), encoding="utf-8")
+    if args.only_edit_radius:
+        print(json.dumps(radius_out, indent=2))
+        return
 
     # =========================================================================
     # 5. Table 7 Contrasts + Fixed vs Open-Membership MILP Bounds (1%-5% Slack)
